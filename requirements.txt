@@ -1,0 +1,10 @@
+anthropic
+beautifulsoup4
+groq
+youtube-transcript-api
+python-dotenv
+langgraph
+ddgs
+crawl4ai
+fastapi
+uvicorn
